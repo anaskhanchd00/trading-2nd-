@@ -1,0 +1,6 @@
+{
+  "name": "Live Trading Academy - Earn With Shahab",
+  "description": "High-converting, single-view 100vh trading community landing page with instant WhatsApp channel join CTA and real-time alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
