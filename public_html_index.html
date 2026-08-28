@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Earn With Shahab | Live Trading Academy</title>
+  <meta name="description" content="Join Shahab's Official Live Trading Academy WhatsApp Channel for daily Red/Green, Big/Small & number predictions." />
+  <meta name="theme-color" content="#030805" />
+  <meta property="og:title" content="Earn With Shahab - Live Trading Academy" />
+  <meta property="og:description" content="Join our official WhatsApp Channel for daily exclusive predictions." />
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" />
+
+  <!-- Fonts & Tailwind CSS CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <!-- Meta Pixel Code (Client ID: 1420507932800747) -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1420507932800747');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1420507932800747&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      background-color: #030805;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+
+    /* Intense Cyber Neon Glow */
+    .neon-glow-btn {
+      background: linear-gradient(180deg, #10f46e 0%, #00c853 50%, #009639 100%);
+      box-shadow: 
+        0 0 20px rgba(16, 244, 110, 0.7),
+        0 0 45px rgba(0, 200, 83, 0.4),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8),
+        inset 0 -2px 4px rgba(0, 70, 25, 0.6);
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .neon-glow-btn:hover {
+      transform: translateY(-2px) scale(1.015);
+      box-shadow: 
+        0 0 30px rgba(16, 244, 110, 0.9),
+        0 0 60px rgba(0, 200, 83, 0.6),
+        inset 0 1px 3px rgba(255, 255, 255, 0.9);
+    }
+    .neon-glow-btn:active {
+      transform: translateY(1px) scale(0.98);
+      box-shadow: 
+        0 0 15px rgba(16, 244, 110, 0.6),
+        0 0 30px rgba(0, 200, 83, 0.4);
+    }
+
+    .neon-border-pulse {
+      animation: border-pulse 3s infinite alternate ease-in-out;
+    }
+    @keyframes border-pulse {
+      0% {
+        border-color: rgba(16, 244, 110, 0.25);
+        box-shadow: 0 0 15px rgba(16, 244, 110, 0.1);
+      }
+      100% {
+        border-color: rgba(16, 244, 110, 0.65);
+        box-shadow: 0 0 25px rgba(16, 244, 110, 0.3);
+      }
+    }
+
+    .shield-glow {
+      filter: drop-shadow(0 0 18px rgba(16, 244, 110, 0.65)) drop-shadow(0 0 35px rgba(0, 200, 83, 0.35));
+    }
+
+    @keyframes candle-flicker {
+      0%, 100% { opacity: 0.85; transform: scaleY(1); }
+      50% { opacity: 1; transform: scaleY(1.05); }
+    }
+    .candle-anim-1 { animation: candle-flicker 2.2s infinite ease-in-out; }
+    .candle-anim-2 { animation: candle-flicker 3.1s infinite ease-in-out 0.4s; }
+  </style>
+</head>
+<body class="bg-[#020603] text-white flex items-center justify-center">
+
+  <div class="relative w-full h-[100dvh] max-h-[100dvh] flex items-center justify-center p-2 sm:p-4 md:p-6 overflow-hidden bg-[#030704]">
+    <!-- Ambient Lighting Background -->
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-emerald-950/40 via-[#030805] to-[#010402]"></div>
+
+    <!-- Main Single-Screen Phone Frame (No Scroll) -->
+    <div
+      id="single-screen-app"
+      class="relative w-full max-w-[420px] h-[98dvh] max-h-[860px] rounded-[36px] sm:rounded-[42px] bg-[#07110a]/95 border-2 border-emerald-500/40 shadow-[0_0_50px_rgba(16,244,110,0.2)] flex flex-col justify-between items-center px-4 sm:px-6 py-4 sm:py-5 overflow-hidden z-10 neon-border-pulse"
+    >
+      <!-- Background Cyber Grid & Candlesticks -->
+      <div class="absolute inset-0 pointer-events-none overflow-hidden select-none">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] h-[350px] bg-emerald-500/15 rounded-full blur-[100px]"></div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 w-[300px] h-[250px] bg-green-500/10 rounded-full blur-[90px]"></div>
+
+        <!-- Cyber Circuit SVG -->
+        <svg class="absolute inset-0 w-full h-full opacity-35" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="circuit-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+              <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#10f46e" stroke-width="0.5" stroke-opacity="0.08"/>
+              <circle cx="0" cy="0" r="1.5" fill="#10f46e" fill-opacity="0.2"/>
+              <circle cx="60" cy="60" r="1.5" fill="#10f46e" fill-opacity="0.2"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#circuit-grid)"/>
+          <g stroke="#00e676" stroke-width="1.2" stroke-opacity="0.25" fill="none" stroke-linecap="round">
+            <path d="M 10 400 L 40 430 H 110 L 130 450 V 520 L 150 540 H 180" />
+            <circle cx="10" cy="400" r="2.5" fill="#00e676" fill-opacity="0.5" />
+            <circle cx="180" cy="540" r="2.5" fill="#00e676" fill-opacity="0.5" />
+            <path d="M 20 620 H 70 L 90 640 H 150 L 170 660 H 200" />
+            <circle cx="20" cy="620" r="2.5" fill="#00e676" fill-opacity="0.5" />
+            <circle cx="200" cy="660" r="2.5" fill="#00e676" fill-opacity="0.5" />
+            <path d="M 390 420 L 360 450 H 300 L 280 470 V 550 L 260 570 H 220" />
+            <circle cx="390" cy="420" r="2.5" fill="#00e676" fill-opacity="0.5" />
+            <circle cx="220" cy="570" r="2.5" fill="#00e676" fill-opacity="0.5" />
+            <path d="M 380 640 H 330 L 310 660 H 250 L 230 680 H 190" />
+            <circle cx="380" cy="640" r="2.5" fill="#00e676" fill-opacity="0.5" />
+            <circle cx="190" cy="680" r="2.5" fill="#00e676" fill-opacity="0.5" />
+          </g>
+        </svg>
+
+        <!-- Left Candlesticks -->
+        <div class="absolute left-1.5 sm:left-3 top-1/3 -translate-y-1/2 flex flex-col gap-3 opacity-80 candle-anim-1">
+          <div class="flex flex-col items-center">
+            <div class="w-[1.5px] h-3 bg-red-500"></div>
+            <div class="w-2 sm:w-2.5 h-7 bg-red-500 rounded-[1px] shadow-[0_0_8px_rgba(239,68,68,0.7)]"></div>
+            <div class="w-[1.5px] h-4 bg-red-500"></div>
+          </div>
+          <div class="flex flex-col items-center ml-2">
+            <div class="w-[1.5px] h-2 bg-red-500"></div>
+            <div class="w-2 sm:w-2.5 h-10 bg-red-500 rounded-[1px] shadow-[0_0_8px_rgba(239,68,68,0.7)]"></div>
+            <div class="w-[1.5px] h-5 bg-red-500"></div>
+          </div>
+          <div class="flex flex-col items-center -ml-1">
+            <div class="w-[1.5px] h-4 bg-emerald-400"></div>
+            <div class="w-2 sm:w-2.5 h-14 bg-emerald-400 rounded-[1px] shadow-[0_0_10px_rgba(52,211,153,0.8)]"></div>
+            <div class="w-[1.5px] h-3 bg-emerald-400"></div>
+          </div>
+        </div>
+
+        <!-- Right Candlesticks -->
+        <div class="absolute right-1.5 sm:right-3 bottom-1/4 flex flex-col gap-2.5 opacity-80 candle-anim-2">
+          <div class="flex flex-col items-center -mr-1">
+            <div class="w-[1.5px] h-2 bg-red-500"></div>
+            <div class="w-2 sm:w-2.5 h-6 bg-red-500 rounded-[1px] shadow-[0_0_8px_rgba(239,68,68,0.7)]"></div>
+            <div class="w-[1.5px] h-3 bg-red-500"></div>
+          </div>
+          <div class="flex flex-col items-center mr-1">
+            <div class="w-[1.5px] h-4 bg-red-500"></div>
+            <div class="w-2 sm:w-2.5 h-9 bg-red-500 rounded-[1px] shadow-[0_0_8px_rgba(239,68,68,0.7)]"></div>
+            <div class="w-[1.5px] h-3 bg-red-500"></div>
+          </div>
+          <div class="flex flex-col items-center -mr-2">
+            <div class="w-[1.5px] h-5 bg-emerald-400"></div>
+            <div class="w-2 sm:w-2.5 h-12 bg-emerald-400 rounded-[1px] shadow-[0_0_12px_rgba(52,211,153,0.9)]"></div>
+            <div class="w-[1.5px] h-3 bg-emerald-400"></div>
+          </div>
+          <div class="flex flex-col items-center mr-0.5">
+            <div class="w-[1.5px] h-6 bg-emerald-400"></div>
+            <div class="w-2 sm:w-2.5 h-16 bg-[#10f46e] rounded-[1px] shadow-[0_0_14px_rgba(16,244,110,1)]"></div>
+            <div class="w-[1.5px] h-4 bg-emerald-400"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top Status Bar -->
+      <div class="w-full flex items-center justify-between z-20 text-[11px] text-emerald-400/90 font-semibold select-none px-1">
+        <div class="flex items-center gap-1.5 bg-emerald-950/70 border border-emerald-500/30 px-2.5 py-1 rounded-full shadow-inner">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-[#10f46e]"></span>
+          </span>
+          <span id="onlineCount" class="font-mono text-emerald-300">1,842 Online</span>
+        </div>
+
+        <button
+          onclick="copyWhatsAppLink()"
+          id="copyBtn"
+          title="Copy Link"
+          class="px-2.5 py-1 rounded-full bg-slate-900/80 border border-emerald-500/30 text-slate-300 hover:text-emerald-400 hover:border-emerald-400 transition text-[11px] flex items-center gap-1"
+        >
+          <span>📋</span> <span id="copyText">Copy Link</span>
+        </button>
+      </div>
+
+      <!-- 1. Shield Emblem -->
+      <div class="z-20 my-auto py-1 flex flex-col items-center justify-center select-none">
+        <div class="relative w-40 h-44 sm:w-44 sm:h-48 flex items-center justify-center shield-glow">
+          <svg viewBox="0 0 240 260" class="w-full h-full filter drop-shadow(0 10px 15px rgba(0,0,0,0.8))" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="green_glow_filter" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="3" result="blur" />
+                <feComposite in="SourceGraphic" in2="blur" operator="over" />
+              </filter>
+              <linearGradient id="shield_metal_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2c3e35" />
+                <stop offset="50%" stop-color="#14211a" />
+                <stop offset="100%" stop-color="#08100b" />
+              </linearGradient>
+              <linearGradient id="shield_chrome_stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#7bf4ad" />
+                <stop offset="30%" stop-color="#ffffff" />
+                <stop offset="70%" stop-color="#10b981" />
+                <stop offset="100%" stop-color="#047857" />
+              </linearGradient>
+              <linearGradient id="shield_inner_dark" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#0a1d13" />
+                <stop offset="100%" stop-color="#020804" />
+              </linearGradient>
+              <linearGradient id="arrow_glow_grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#00e676" />
+                <stop offset="100%" stop-color="#ffffff" />
+              </linearGradient>
+            </defs>
+
+            <!-- Outer Shield -->
+            <path d="M120 8 L218 52 C218 135 190 205 120 252 C50 205 22 135 22 52 L120 8 Z" fill="url(#shield_metal_bg)" stroke="url(#shield_chrome_stroke)" stroke-width="5" stroke-linejoin="round"/>
+            <!-- Inner Shield -->
+            <path d="M120 18 L206 58 C206 130 180 194 120 236 C60 194 34 130 34 58 L120 18 Z" fill="url(#shield_inner_dark)" stroke="#10f46e" stroke-width="2.5" stroke-opacity="0.8"/>
+
+            <!-- Circuits -->
+            <path d="M50 85 H90 L105 100 V130" stroke="#00e676" stroke-width="1.5" stroke-opacity="0.4" stroke-linecap="round"/>
+            <circle cx="50" cy="85" r="2.5" fill="#00e676" fill-opacity="0.7"/>
+            <circle cx="105" cy="130" r="2.5" fill="#00e676" fill-opacity="0.7"/>
+            <path d="M190 85 H150 L135 100 V130" stroke="#00e676" stroke-width="1.5" stroke-opacity="0.4" stroke-linecap="round"/>
+            <circle cx="190" cy="85" r="2.5" fill="#00e676" fill-opacity="0.7"/>
+            <circle cx="135" cy="130" r="2.5" fill="#00e676" fill-opacity="0.7"/>
+
+            <!-- Compass -->
+            <g transform="translate(68, 52) scale(0.7)">
+              <circle cx="30" cy="30" r="18" stroke="#00e676" stroke-width="2" fill="#062414" fill-opacity="0.8" />
+              <path d="M30 16 V22 M30 38 V44 M16 30 H22 M38 30 H44" stroke="#00e676" stroke-width="1.5" stroke-linecap="round" />
+              <path d="M22 38 L38 22" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+              <circle cx="30" cy="30" r="3" fill="#ffffff" />
+              <rect x="52" y="14" width="32" height="24" rx="4" fill="#051c10" stroke="#00e676" stroke-width="1.5" stroke-opacity="0.6" />
+              <path d="M56 30 L64 24 L72 28 L80 18" stroke="#00e676" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </g>
+
+            <!-- Breakout Arrow -->
+            <path d="M142 88 L182 28 M182 28 H158 M182 28 V52" stroke="url(#arrow_glow_grad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" filter="url(#green_glow_filter)" />
+
+            <!-- Candlesticks in Shield -->
+            <g transform="translate(48, 88)">
+              <line x1="18" y1="20" x2="18" y2="78" stroke="#00e676" stroke-width="2" />
+              <rect x="12" y="32" width="12" height="36" rx="2" fill="#00e676" />
+
+              <line x1="42" y1="26" x2="42" y2="72" stroke="#ff3b30" stroke-width="2" />
+              <rect x="36" y="38" width="12" height="26" rx="2" fill="#ff3b30" />
+
+              <line x1="66" y1="12" x2="66" y2="82" stroke="#00e676" stroke-width="2" />
+              <rect x="60" y="24" width="12" height="48" rx="2" fill="#00e676" />
+
+              <line x1="90" y1="18" x2="90" y2="76" stroke="#ff3b30" stroke-width="2" />
+              <rect x="84" y="30" width="12" height="34" rx="2" fill="#ff3b30" />
+
+              <line x1="114" y1="6" x2="114" y2="84" stroke="#00e676" stroke-width="2.5" />
+              <rect x="108" y="16" width="12" height="58" rx="2" fill="#10f46e" filter="url(#green_glow_filter)" />
+
+              <line x1="134" y1="28" x2="134" y2="70" stroke="#00e676" stroke-width="2" />
+              <rect x="129" y="38" width="10" height="22" rx="2" fill="#00e676" />
+            </g>
+          </svg>
+
+          <!-- Banner -->
+          <div class="absolute -bottom-2 w-[190px] sm:w-[205px]">
+            <div class="relative py-1.5 px-3 rounded-lg bg-gradient-to-r from-slate-900 via-emerald-950 to-slate-900 border border-emerald-400/80 shadow-lg shadow-emerald-950 flex items-center justify-center">
+              <span class="text-[10px] sm:text-[11px] font-black tracking-widest text-emerald-300 uppercase filter drop-shadow(0 0 4px rgba(16,244,110,0.8))">
+                LIVE TRADING ACADEMY
+              </span>
+            </div>
+            <div class="flex justify-center -mt-0.5">
+              <svg width="60" height="14" viewBox="0 0 60 14" fill="none">
+                <path d="M0 0 L30 12 L60 0 L45 3 L30 8 L15 3 Z" fill="#10f46e" fill-opacity="0.8" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Main Title -->
+      <div class="z-20 text-center my-auto">
+        <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-white flex items-center justify-center gap-2 drop-shadow-md">
+          <span>Earn With</span>
+          <span class="text-[#10f46e] filter drop-shadow-[0_0_12px_rgba(16,244,110,0.8)]">
+            Shahab
+          </span>
+        </h1>
+      </div>
+
+      <!-- 3. Challenge Badge -->
+      <div class="z-20 w-full max-w-[340px] my-auto">
+        <div class="w-full py-2.5 px-4 rounded-full bg-[#08170e]/90 border border-emerald-500/50 shadow-[0_0_15px_rgba(16,244,110,0.2)] flex items-center justify-center gap-2 text-center text-xs sm:text-sm font-bold text-white tracking-wide">
+          <span class="text-base">🔥</span>
+          <span>Join the 30-Day Challenge</span>
+        </div>
+      </div>
+
+      <!-- 4. MAIN ACTION BUTTON: WhatsApp Icon + Hand 👉 + Join WhatsApp Channel -->
+      <div class="z-20 w-full max-w-[340px] my-auto">
+        <button
+          onclick="openWhatsAppChannel()"
+          class="w-full py-3.5 sm:py-4 px-3 sm:px-4 rounded-full neon-glow-btn text-slate-950 font-black tracking-wide flex items-center justify-between cursor-pointer group select-none shadow-[0_0_25px_rgba(16,244,110,0.7)]"
+        >
+          <!-- WhatsApp Icon + Hand Emoji -->
+          <div class="flex items-center gap-1.5 shrink-0">
+            <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/25 border border-white/40 flex items-center justify-center text-slate-950 shadow-inner group-hover:scale-105 transition-transform">
+              <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current text-slate-950" viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
+              </svg>
+            </div>
+            <span class="text-xl sm:text-2xl inline-block -mr-1 animate-pulse select-none filter drop-shadow-sm group-hover:translate-x-1 transition-transform">
+              👉
+            </span>
+          </div>
+
+          <!-- Exact Title -->
+          <span class="font-black text-base sm:text-lg text-slate-950 tracking-tight drop-shadow-sm flex-1 text-center whitespace-nowrap px-1">
+            Join WhatsApp Channel
+          </span>
+
+          <!-- Pulse Dot -->
+          <div class="relative flex items-center justify-center w-4 h-4 shrink-0">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-slate-950 opacity-60"></span>
+            <span class="relative inline-flex rounded-full h-3 w-3 bg-slate-950"></span>
+          </div>
+        </button>
+      </div>
+
+      <!-- 5. Checklist Badges -->
+      <div class="z-20 w-full max-w-[340px] flex flex-col gap-2.5 my-auto">
+        <div class="w-full py-2.5 px-4 rounded-full bg-[#06140b]/90 border border-emerald-500/40 flex items-center gap-3 shadow-[0_0_10px_rgba(16,244,110,0.1)]">
+          <div class="w-6 h-6 rounded-full bg-[#10f46e] text-slate-950 flex items-center justify-center font-bold text-xs shrink-0 shadow-md">
+            ✓
+          </div>
+          <span class="text-sm sm:text-base font-bold text-white tracking-wide">
+            Red/Green
+          </span>
+        </div>
+
+        <div class="w-full py-2.5 px-4 rounded-full bg-[#06140b]/90 border border-emerald-500/40 flex items-center gap-3 shadow-[0_0_10px_rgba(16,244,110,0.1)]">
+          <div class="w-6 h-6 rounded-full bg-[#10f46e] text-slate-950 flex items-center justify-center font-bold text-xs shrink-0 shadow-md">
+            ✓
+          </div>
+          <span class="text-sm sm:text-base font-bold text-white tracking-wide">
+            Big/Small/Numbers
+          </span>
+        </div>
+
+        <div class="w-full py-2.5 px-4 rounded-full bg-[#06140b]/90 border border-emerald-500/40 flex items-center gap-3 shadow-[0_0_10px_rgba(16,244,110,0.1)]">
+          <div class="w-6 h-6 rounded-full bg-[#10f46e] text-slate-950 flex items-center justify-center font-bold text-xs shrink-0 shadow-md">
+            ✓
+          </div>
+          <span class="text-sm sm:text-base font-bold text-white tracking-wide flex items-center justify-between w-full">
+            <span>4k+ members</span>
+            <span class="text-[10px] text-emerald-400 font-normal bg-emerald-950/60 px-2 py-0.5 rounded-full border border-emerald-500/20">
+              Verified
+            </span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Urgency Countdown Footer -->
+      <div class="z-20 w-full text-center text-[10px] sm:text-[11px] text-emerald-400/80 font-medium select-none pt-1">
+        <div class="flex items-center justify-center gap-1.5">
+          <span class="animate-pulse">⏰</span>
+          <span>Next Live Trading Alert in:</span>
+          <span id="countdownTimer" class="font-mono font-bold text-[#10f46e] bg-emerald-950/80 px-1.5 py-0.5 rounded border border-emerald-500/30">
+            04:45
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_CHANNEL_URL = "https://www.whatsapp.com/channel/0029VbDStBaCBtxFxAGGhh1M";
+
+    function openWhatsAppChannel() {
+      try {
+        confetti({
+          particleCount: 75,
+          spread: 70,
+          origin: { y: 0.7 },
+          colors: ['#25D366', '#128C7E', '#34D399', '#10B981', '#FFFFFF']
+        });
+      } catch(e) {}
+
+      // Meta Pixel Lead Event with valid currency and value parameters (Fixes ROAS issue)
+      try {
+        if (typeof fbq === 'function') {
+          fbq('track', 'Lead', {
+            content_name: 'WhatsApp Channel Join',
+            content_category: 'Live Trading Academy',
+            currency: 'USD',
+            value: 1.00
+          });
+        }
+      } catch(err) {
+        console.error('Pixel track error:', err);
+      }
+
+      window.open(WHATSAPP_CHANNEL_URL, '_blank');
+    }
+
+    function copyWhatsAppLink() {
+      navigator.clipboard.writeText(WHATSAPP_CHANNEL_URL);
+      const textSpan = document.getElementById('copyText');
+      textSpan.innerText = 'Copied!';
+      setTimeout(() => {
+        textSpan.innerText = 'Copy Link';
+      }, 2000);
+    }
+
+    // Dynamic Online Count Fluctuation
+    let currentUsers = 1842;
+    setInterval(() => {
+      currentUsers += (Math.random() > 0.5 ? 1 : -1) * Math.floor(Math.random() * 3 + 1);
+      const el = document.getElementById('onlineCount');
+      if (el) el.innerText = currentUsers.toLocaleString() + ' Online';
+    }, 3500);
+
+    // Live Alert Timer Countdown
+    let timeLeft = 285;
+    setInterval(() => {
+      if (timeLeft > 0) {
+        timeLeft--;
+      } else {
+        timeLeft = 300;
+      }
+      const m = Math.floor(timeLeft / 60);
+      const s = timeLeft % 60;
+      const formatted = String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+      const timerEl = document.getElementById('countdownTimer');
+      if (timerEl) timerEl.innerText = formatted;
+    }, 1000);
+  </script>
+</body>
+</html>

@@ -42,6 +42,19 @@ export const SingleViewCard: React.FC<SingleViewCardProps> = ({
 
   const handleJoinWhatsApp = () => {
     triggerJoinConfetti();
+    try {
+      if (typeof window !== 'undefined' && (window as any).fbq) {
+        // Track Lead with required valid ISO 3-letter currency code & numeric value to fix ROAS warning
+        (window as any).fbq('track', 'Lead', {
+          content_name: 'WhatsApp Channel Join',
+          content_category: 'Live Trading Academy',
+          currency: 'USD',
+          value: 1.00,
+        });
+      }
+    } catch {
+      // safe fallback
+    }
     window.open(config.channelUrl, '_blank', 'noopener,noreferrer');
   };
 
